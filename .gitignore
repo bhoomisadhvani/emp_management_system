@@ -1,0 +1,13 @@
+
+# Environment Variables
+.env
+.env.*
+
+# Node Modules
+node_modules/
+
+# Debug Logs
+*.log
+
+# System Files
+.DS_Store
