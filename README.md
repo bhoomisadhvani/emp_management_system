@@ -9,7 +9,7 @@ A backend application built with Node.js and Express.js to manage employee recor
 - Mongoose
 - Zod
 
-# Render Deployment : https://emp-management-system-q591.onrender.com/
+Render deployment : https://emp-management-system-q591.onrender.com/
 
 ## 📸 Screenshots
 
