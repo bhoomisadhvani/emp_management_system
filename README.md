@@ -54,7 +54,6 @@ MONGO_URL=your_mongodb_connection_string
 
 bash
 npm start
-<img width="1920" height="1080" alt="Screenshot 2027-01-01 195142" src="https://github.com/user-attachments/assets/676a2dc4-bdde-4a55-a19f-2a87275f7e40" />
 
 
 ## 👩‍💻 Developer
